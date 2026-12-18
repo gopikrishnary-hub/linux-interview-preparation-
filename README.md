@@ -1,4 +1,4 @@
-# linux-interview-preparation-
+# linux-interview-preparation
 
 
 ## Objective
